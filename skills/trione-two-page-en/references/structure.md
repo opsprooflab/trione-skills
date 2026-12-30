@@ -5,7 +5,7 @@ The five rules in SKILL.md say what to do. This page says how to lay it out and 
 **Write a one-line delivery list before you start** (for example: index.html + content.html). Skip the home page only when the user clearly asks for a single page.
 
 ## 1. Home page: one screen
-- One headline that says what the reader gets, at most three big numbers, one map or flow that opens the matching cell when tapped, and one or two main buttons.
+- One headline that says what the reader gets, at most three big numbers (not on phones), one map or flow that opens the matching cell when tapped, and one or two main buttons.
 - **The main action can be completed on the home page**, because many people never open the content page. Examples: send one sentence, cast a vote, or tick the three decisions a meeting must make and copy the agenda.
 - No full outline, no details, no wall of cards.
 - Both pages read the same data, so the home numbers follow the content page.
@@ -19,7 +19,7 @@ The five rules in SKILL.md say what to do. This page says how to lay it out and 
 | | Outline | Work area |
 |---|---|---|
 | Phone upright | On top: sections in a row, sub-items under each | The rest of the screen; previous / page number / next in the bottom row |
-| Phone sideways (height 500px or less) | Left column, about 30% | Right side; the home page becomes two columns |
+| Phone sideways (height 500px or less) | Left column, about 30%, two cells per row, all visible without scrolling | Right side; the home page becomes two columns |
 | Computer | On top, horizontal | Main visual on the left, all cards visible on the right |
 
 ## 4. How to code it

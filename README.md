@@ -35,6 +35,8 @@ npx skills add opsprooflab/trione-skills --skill trione-two-page-en
 
 > Follow this skill and turn my idea into a two-page website. I am a beginner. Ask me one question at a time and wait until I say it is done. My idea is: ____
 
+After you approve the outline, building takes about one to four minutes. A long "thinking" message is normal. ChatGPT gives you two files to download. Gemini gives you two blocks of code: save them in one folder with the file names it tells you.
+
 ## What you get
 - Two pages: `index.html` and `content.html`. They open in any browser.
 - The full outline stays on top, and the current cell is lit.

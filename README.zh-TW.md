@@ -33,6 +33,8 @@ npx skills add opsprooflab/trione-skills --skill trione-two-page
 
 > 照這份技能，把我的點子做成兩頁網站。我是新手，一次只問我一題，做完一步等我說好再繼續。我的點子是：＿＿＿
 
+說「好」之後，AI 要一到四分鐘才做得完，畫面停在「思考中」是正常的。ChatGPT 會給你兩個檔下載；Gemini 會給兩段程式碼，照它說的檔名存在同一個資料夾就能打開。
+
 ## 你會拿到什麼
 - 兩個網頁：`index.html` 和 `content.html`，用瀏覽器就能打開。
 - 完整課綱固定在最上面，目前那一格會亮。

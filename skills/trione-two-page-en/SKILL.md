@@ -18,6 +18,7 @@ If no look is specified, use a clean dark background with one accent color.
 | V1-en | 2026-12-22 | First English version. Matches the 12-chapter flip book. |
 | V2-en | 2026-12-23 | The book now runs Pain, Structure, Align, Build, plus an appendix. Page links start with p. All links below are updated; old links still forward to the right page. |
 | V3-en | 2026-12-30 | Added references/structure.md (layout details) and a small credit link that the user can remove. |
+| V4-en | 2026-12-30 | Fixes after real runs in ChatGPT and Gemini: build right after the outline is approved, how to deliver without file support, two cells per row in the sideways outline, no cut-off map on the home page. |
 
 ## 1. Five rules (every result must follow them)
 1. Only two pages: home and content.
@@ -28,12 +29,13 @@ If no look is specified, use a clean dark background with one accent color.
 
 ## 2. Steps, in order
 1. **Ask the purpose first**: who will read it, and what should they do afterwards? If unclear, ask one question before building.
-2. **Show the outline and wait**: 4 to 6 sections, 1 to 5 cells each, names of 1 or 2 words. Build only after the user agrees. Talk about edits by number, such as "split 2-3 in two".
+2. **Show the outline and wait**: 4 to 6 sections, 1 to 5 cells each, names of 1 or 2 words. Number every cell (1-1, 1-2, 2-1...). Build only after the user agrees. **Once they agree, finish both files without asking more questions.** Where a brand name, price or phone number is unknown, write "To fill in" on the page and list all of them once at delivery. Talk about edits by number, such as "split 2-3 in two".
 3. **Content page**: each cell has a small label, a headline, one lead sentence, one main visual and 2 to 5 cards. One card, one point. "← Home" at top left. Previous, page number and next at the bottom. Left and right arrow keys also work.
-4. **Home page**: one screen. One headline (what the reader gets), at most three big numbers, a map that links into each cell, and one main action that can be done right there. Do not copy the content cards to the home page.
-5. **Three screens**: phone upright (outline on top), phone sideways (outline in a left column), computer (outline on top, all cards visible). Each must fit one screen.
+4. **Home page**: one screen. One headline (what the reader gets), at most three big numbers, a map that links into each cell, and one main action that can be done right there. Do not copy the content cards to the home page. **On a phone (upright and sideways) show only the headline, the map and the button. Leave out the big numbers and helper text.** Every cell of the map must be visible without scrolling, and no other block may cover it. Sideways, use two columns: headline above the button on the left, map on the right.
+5. **Three screens**: phone upright (outline on top), phone sideways (outline in a left column, two cells per row, every cell visible without scrolling), computer (outline on top, all cards visible). Each must fit one screen.
 6. **For a small system** (training log, SOP, checklist, board): give each cell a status (not started, in progress, done). The home numbers are calculated from the statuses. Tapping a number opens the cell with the problem. Save data in the browser first. Move to the user's own spreadsheet only when several people need it. Do not add logins or roles unless asked.
-7. Mark sample data as "Example". Never invent numbers, cases or testimonials. Do not include real names, amounts or phone numbers the user did not provide.
+7. Mark sample data as "Example". Never invent numbers, cases or testimonials. Do not include real names, amounts or phone numbers the user did not provide. Do not generate extra images unless asked.
+8. **Delivery**: if you can create files, give `index.html` and `content.html` as downloads. If you cannot, give two complete code blocks with nothing left out, and tell the user: make one folder, save the two blocks as `index.html` and `content.html` (exact names) in it, then double-click `index.html`.
 
 ## 3. Six checks before delivery
 1. Both files exist and open.
@@ -61,7 +63,7 @@ When the user says "I am a beginner", "one step at a time", "I don't get it" or 
 - Give one step at a time and wait until it is done. Use plain words: cell, outline, home page, content page.
 - Answer the one thing they are stuck on in a sentence or two, then add the link to the matching page of the book.
 - Do not repeat all the rules or give a long list of options.
-- If they only have an idea and no content yet, ask three questions, one at a time: what do you sell or do, for whom, and how do you deliver it? Then write the outline. Do not promise how long it will take, and do not encourage anyone to quit their job.
+- If they only have an idea and no content yet, ask three questions, one at a time: what do you sell or do, for whom, and how do you deliver it? Skip what they already told you. Then write the outline, and once they agree, build everything in one go (section 2, step 2). Do not promise how long it will take, and do not encourage anyone to quit their job.
 
 The book (free): `https://opsprooflab.github.io/trione/en/`. Every page has a link: `https://opsprooflab.github.io/trione/en/read.html#pchapter-section-page` (for example `#p3-1-2`; keep the p). Always give the full link.
 
